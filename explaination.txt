@@ -1,0 +1,16 @@
+How to run: 
+
+npm i
+node app.js
+
+in the terminal open up the localhost link
+
+Q1. I found my spinner on https://cssloaders.github.io/ it was a cool Pac-man loader
+I've changed the color of it to match my white background, then I made it rotate 180 degrees every time
+it eats. finally I adjusted the sizing to make it slightly bigger.
+
+Q2. I got inspiration from the https://miketricking.github.io/bootstrap-image-hover/ from hover effect 4v2
+I liked how the text moved up from the bottom. Though I ended up changing pretty much all of it.
+I have my text be from the bottom from the image instead of being from the middle of the image 
+to move up on top of it. Then I have the <li> elements scale up by a bit when you hover over them.
+ Then my last change was that I changed the overlay color from blue to a gray.
